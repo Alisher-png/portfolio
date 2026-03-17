@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">DevPortfolio</h1>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+
+<section id="home" class="hero">
+
+<h2>Salom 👋</h2>
+
+<h1>Men Alisher <span id="typing"></span></h1>
+        
+<p>Men HTML CSS JavaScript bilan zamonaviy web saytlar yarataman.</p>
+
+<button onclick="scrollProjects()">Mening ishlarim</button>
+
+</section>
+
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Men frontend developer bo‘lish yo‘lida o‘rganayapman.
+Zamonaviy dizaynli va responsive saytlar yaratishni yaxshi ko‘raman.
+</p>
+
+<div class="about-box">
+
+<div class="box">
+<h3>Frontend</h3>
+<p>HTML CSS JS</p>
+</div>
+
+<div class="box">
+<h3>Responsive</h3>
+<p>Telefon va PC uchun mos</p>
+</div>
+
+<div class="box">
+<h3>Creative</h3>
+<p>Zamonaviy UI dizayn</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<p>HTML</p>
+<div class="bar"><span style="width:95%"></span></div>
+</div>
+
+<div class="skill">
+<p>CSS</p>
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill">
+<p>JavaScript</p>
+<div class="bar"><span style="width:80%"></span></div>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="filters">
+
+<button onclick="filterProject('all')">All</button>
+<button onclick="filterProject('web')">Web</button>
+<button onclick="filterProject('app')">App</button>
+
+</div>
+
+<div class="projects">
+
+<div class="project web">
+<h3>Portfolio Website</h3>
+<p>HTML CSS JS bilan yaratilgan portfolio</p>
+</div>
+
+<div class="project web">
+<h3>Landing Page</h3>
+<p>Responsive landing page</p>
+</div>
+
+<div class="project app">
+<h3>Todo App</h3>
+<p>JavaScript bilan yozilgan</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="form">
+
+<input type="text" placeholder="Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 DevPortfolio</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
